@@ -23,7 +23,6 @@ namespace CSE2522_Assignment02.Tests.Tests
 
             if (!hasExpected)
             {
-                // fallback: show what we got (useful for debugging)
                 var actualText = page.WaitAndGetResultText(seconds: 20);
                 Assert.Fail("Expected result text to contain 'Data calculated' but got: " + actualText);
             }

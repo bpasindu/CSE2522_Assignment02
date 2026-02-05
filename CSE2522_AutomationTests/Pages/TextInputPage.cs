@@ -11,11 +11,9 @@ namespace CSE2522_Assignment02.Tests.Pages
             _driver = driver;
         }
 
-        // Elements
         private IWebElement InputBox => _driver.FindElement(By.Id("newButtonName"));
         private IWebElement Button => _driver.FindElement(By.Id("updatingButton"));
 
-        // Actions
         public void Open()
         {
             _driver.FindElement(By.LinkText("Text Input")).Click();

@@ -15,7 +15,6 @@ namespace CSE2522_Assignment02.Tests.Core
             Driver = DriverFactory.CreateChrome();
             Driver.Navigate().GoToUrl(BaseUrl);
 
-            // confirm navigation worked
             Assert.That(Driver.Url, Does.Contain("uitestingplayground.com"));
         }
 

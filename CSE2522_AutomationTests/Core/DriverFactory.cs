@@ -1,7 +1,5 @@
 ﻿using OpenQA.Selenium;
 using OpenQA.Selenium.Chrome;
-using WebDriverManager;
-using WebDriverManager.DriverConfigs.Impl;
 
 namespace CSE2522_Assignment02.Tests.Core
 {
@@ -9,9 +7,7 @@ namespace CSE2522_Assignment02.Tests.Core
     {
         public static IWebDriver CreateChrome()
         {
-            new DriverManager().SetUpDriver(new ChromeConfig());
-
-            var options = new ChromeOptions();
+            ChromeOptions options = new ChromeOptions();
             options.AddArgument("--start-maximized");
             options.AddArgument("--disable-gpu");
             options.AddArgument("--no-sandbox");

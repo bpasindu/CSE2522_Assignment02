@@ -12,12 +12,10 @@ namespace CSE2522_Assignment02.Tests.Pages
             _driver = driver;
         }
 
-        // Button locators
         private By AlertButtonBy => By.Id("alertButton");
         private By ConfirmButtonBy => By.Id("confirmButton");
         private By PromptButtonBy => By.Id("promptButton");
 
-        // ---------------- Page Actions ----------------
 
         public void Open()
         {
@@ -36,7 +34,6 @@ namespace CSE2522_Assignment02.Tests.Pages
         public void ClickConfirm() => ClickFirst(ConfirmButtonBy, By.XPath("//button[contains(.,'Confirm')]"));
         public void ClickPrompt() => ClickFirst(PromptButtonBy, By.XPath("//button[contains(.,'Prompt')]"));
 
-        // ---------------- Alert Handling ----------------
 
         public string WaitAndGetAlertText(int seconds = 5)
         {
@@ -65,7 +62,6 @@ namespace CSE2522_Assignment02.Tests.Pages
             _driver.SwitchTo().Alert().SendKeys(text);
         }
 
-        // ---------------- Validation Helpers ----------------
 
         public bool IsAlertPresent()
         {
@@ -80,7 +76,6 @@ namespace CSE2522_Assignment02.Tests.Pages
             }
         }
 
-        // ---------------- Private Helpers ----------------
 
         private void ClickFirst(params By[] locators)
         {

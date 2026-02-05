@@ -18,9 +18,7 @@ namespace CSE2522_Assignment02.Tests.Tests
                 "Sample App page should display username, password, and login button.");
         }
 
-        // NOTE: According to UI Testing Playground Sample App:
-        // Valid username = "SampleUser"
-        // Valid password = "pwd"
+        
         [TestCase(TestName = "TC002_2 - Sample App - Successful Login")]
         public void TC002_2_SampleApp_SuccessfulLogin()
         {

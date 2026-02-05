@@ -41,7 +41,6 @@ namespace CSE2522_Assignment02.Tests.Tests
             var page = new AlertsPage(Driver!);
             page.Open();
 
-            // Accept path
             page.ClickConfirm();
             var confirmText = page.WaitAndGetAlertText(5);
             Assert.That(confirmText, Is.Not.Empty,
@@ -51,7 +50,6 @@ namespace CSE2522_Assignment02.Tests.Tests
             Assert.That(page.IsAlertPresent(), Is.False,
                 "Confirm alert should close after Accept.");
 
-            // Dismiss path
             page.ClickConfirm();
             var confirmText2 = page.WaitAndGetAlertText(5);
             Assert.That(confirmText2, Is.Not.Empty,

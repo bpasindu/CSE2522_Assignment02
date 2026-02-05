@@ -12,11 +12,9 @@ namespace CSE2522_Assignment02.Tests.Pages
             _driver = driver;
         }
 
-        // Elements (UI Testing Playground - Client Side Delay)
-        private By TriggerButtonBy => By.Id("ajaxButton");     // common id on this page
-        private By ResultAreaBy => By.Id("content");           // result area
+        private By TriggerButtonBy => By.Id("ajaxButton");    
+        private By ResultAreaBy => By.Id("content");          
 
-        // Actions
         public void Open()
         {
             _driver.FindElement(By.LinkText("Client Side Delay")).Click();
@@ -24,7 +22,6 @@ namespace CSE2522_Assignment02.Tests.Pages
 
         public bool IsPageDisplayed()
         {
-            // simple safe check: button exists & URL contains page name
             return _driver.Url.Contains("clientdelay", StringComparison.OrdinalIgnoreCase)
                    && _driver.FindElement(TriggerButtonBy).Displayed;
         }
@@ -36,10 +33,8 @@ namespace CSE2522_Assignment02.Tests.Pages
 
         public string WaitAndGetResultText(int seconds = 15)
         {
-            // Wait until result area has some meaningful text
             WaitHelper.WaitForElementVisible(_driver, ResultAreaBy, seconds);
 
-            // Many pages render text inside content area; get whole content text
             var content = _driver.FindElement(ResultAreaBy).Text;
             return content;
         }

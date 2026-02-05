@@ -11,13 +11,11 @@ namespace CSE2522_Assignment02.Tests.Pages
             _driver = driver;
         }
 
-        // Elements (UI Testing Playground - Sample App)
         private IWebElement UserNameInput => _driver.FindElement(By.Name("UserName"));
         private IWebElement PasswordInput => _driver.FindElement(By.Name("Password"));
         private IWebElement LoginButton => _driver.FindElement(By.Id("login"));
         private IWebElement StatusLabel => _driver.FindElement(By.Id("loginstatus"));
 
-        // Actions
         public void Open()
         {
             _driver.FindElement(By.LinkText("Sample App")).Click();
